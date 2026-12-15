@@ -1,5 +1,5 @@
 === Payment Gateway for Monnify on WooCommerce ===
-Contributors: Adeleye Ayodeji, biggidroid
+Contributors: Adeleye Ayodeji, biggidroid, maocular
 Donate link: http://adeleyeayodeji.com/
 Tags: Monnify, woocommerce, payment gateway, adeleye plugins, verve, ghana, nigeria, mastercard, visa
 Requires at least: 4.7
